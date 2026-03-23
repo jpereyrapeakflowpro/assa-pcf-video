@@ -1,3 +1,4 @@
+/// <reference types="powerapps-component-framework" />
 import { IInputs, IOutputs } from "./generated/ManifestTypes";
 
 const ICONS = {
@@ -14,20 +15,20 @@ const ICONS = {
 
 export class Base64VideoPlayer implements ComponentFramework.StandardControl<IInputs, IOutputs> {
     // DOM
-    private _container: HTMLDivElement;
-    private _context: ComponentFramework.Context<IInputs>;
-    private _mainContainer: HTMLDivElement;
-    private _toolbar: HTMLDivElement;
-    private _playerWrapper: HTMLDivElement;
-    private _fileNameSpan: HTMLSpanElement;
-    private _videoElement: HTMLVideoElement;
-    private _playBtn: HTMLButtonElement;
-    private _currentTimeSpan: HTMLSpanElement;
-    private _durationSpan: HTMLSpanElement;
-    private _progressBar: HTMLInputElement;
-    private _volumeBar: HTMLInputElement;
-    private _volumeBtn: HTMLButtonElement;
-    private _fullscreenBtn: HTMLButtonElement;
+    private _container!: HTMLDivElement;
+    private _context!: ComponentFramework.Context<IInputs>;
+    private _mainContainer!: HTMLDivElement;
+    private _toolbar!: HTMLDivElement;
+    private _playerWrapper!: HTMLDivElement;
+    private _fileNameSpan!: HTMLSpanElement;
+    private _videoElement!: HTMLVideoElement;
+    private _playBtn!: HTMLButtonElement;
+    private _currentTimeSpan!: HTMLSpanElement;
+    private _durationSpan!: HTMLSpanElement;
+    private _progressBar!: HTMLInputElement;
+    private _volumeBar!: HTMLInputElement;
+    private _volumeBtn!: HTMLButtonElement;
+    private _fullscreenBtn!: HTMLButtonElement;
 
     // State
     private _lastBase64: string = "";
